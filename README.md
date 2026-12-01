@@ -5,5 +5,5 @@ I'm Joachim Strömbergson, an embedded and hardware focused IT security consulta
 For advisory on cryptographic support in ypur hardware design, custom crypto core development, adaptions of cores to your specific needs and integration assistance, [please contact Assured AB](https://www.assured.se/contact)
 
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=secworks&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Secworks's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=secworks&layout=compact&theme=buefy&hide_border=true" /></a> |
+| <a href="https://github.com/stats-organization/github-stats-extended"><img align="center" src="https://github-stats-extended.vercel.app/api?username=secworks&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Secworks GitHub statistics" /></a> | <a href="https://github.com/stats-organization/github-stats-extended"><img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=secworks&layout=compact&theme=buefy&hide_border=true" alt="Secworks top languages" /></a> |
 | ------------- | ------------- |
